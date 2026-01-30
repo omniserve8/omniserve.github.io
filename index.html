@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omniserve | Local Services Hyderabad</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #0b5ed7, #083a9b);
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+  animation: fadeIn 1.5s ease;
+}
+header h1 { margin: 0; font-size: 40px; }
+header p { font-size: 18px; }
+
+/* NAV */
+nav {
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav a {
+  display: inline-block;
+  padding: 15px 20px;
+  text-decoration: none;
+  color: #0b5ed7;
+  font-weight: 600;
+}
+nav a:hover { background: #eef2ff; }
+
+/* SECTIONS */
+section {
+  padding: 50px 20px;
+  max-width: 1100px;
+  margin: auto;
+  animation: slideUp 1s ease;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0b5ed7;
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #0b5ed7;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  margin: 10px;
+  transition: 0.3s;
+}
+.btn:hover { background: #083a9b; }
+
+/* SERVICES */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+.service-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.3s;
+}
+.service-card:hover { transform: translateY(-8px); }
+.service-card h3 { margin-bottom: 10px; }
+
+/* STATUS */
+.status {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.available {
+  background: #d1e7dd;
+  color: #0f5132;
+}
+.not-available {
+  background: #f8d7da;
+  color: #842029;
+}
+
+/* CONTACT */
+.contact-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+footer {
+  background: #0b5ed7;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>OMNISERVE</h1>
+  <p>Trusted Local Service Providers in Hyderabad</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome to Omniserve</h2>
+  <p style="text-align:center; max-width:800px; margin:auto;">
+    Omniserve is a local service platform connecting customers with trusted workers
+    like painters, electricians, carpenters, welders, plumbers and manpower services in Hyderabad.
+  </p>
+
+  <p style="text-align:center;">
+    ఓమ్నిసర్వ్ ద్వారా హైదరాబాద్‌లోని నమ్మకమైన సేవలను సులభంగా పొందవచ్చు.
+  </p>
+
+  <div style="text-align:center;">
+    <a class="btn" href="tel:9346330801">📞 Call Now</a>
+    <a class="btn" href="https://wa.me/919346330801" target="_blank">💬 WhatsApp</a>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+
+  <div class="services">
+
+    <div class="service-card">
+      <h3>🎨 Painting</h3>
+      <span class="status available">Available Today</span>
+    </div>
+
+    <div class="service-card">
+      <h3>👷 Man Power</h3>
+      <span class="status available">Available Today</span>
+    </div>
+
+    <div class="service-card">
+      <h3>💡 Electricians</h3>
+      <span class="status not-available">Not Available Today</span>
+    </div>
+
+    <div class="service-card">
+      <h3>🪚 Carpenters</h3>
+      <span class="status available">Available Today</span>
+    </div>
+
+    <div class="service-card">
+      <h3>🔥 Welders</h3>
+      <span class="status not-available">Not Available Today</span>
+    </div>
+
+    <div class="service-card">
+      <h3>🚰 Plumbers</h3>
+      <span class="status available">Available Today</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+
+  <div class="contact-box">
+    <p><strong>Business:</strong> Omniserve</p>
+    <p><strong>City:</strong> Hyderabad</p>
+    <p><strong>Phone:</strong> 9346330801</p>
+
+    <a class="btn" href="tel:9346330801">Call</a>
+    <a class="btn" href="https://wa.me/919346330801" target="_blank">WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Omniserve Services | Hyderabad</p>
+</footer>
+
+</body>
+</html>
